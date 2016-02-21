@@ -7,4 +7,4 @@ her room, and then she’ll order him to kill someone who’s been trying to com
 
 Kevin is mentally disturbed so he doesn’t question her sister’s return. The player will have the choice to follow her orders or to disobey, leading to different endings. Finding out about the actual reason of the murders will also make the ending change.
 
-[Home]
+[Home](https://github.com/adriancl1/Zork/wiki/Home)
