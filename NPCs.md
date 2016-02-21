@@ -9,3 +9,5 @@ find her diary, leading you to other possible endings if you still help her.
 * Outsider: Aria’s target. He’s someone related to their father who’s visiting and paying 
 his respects behind the house where the graves are at and she knows, but neither Aria 
 nor Kevin fully recognize him. She uses him as a test of how committed Kevin is to her.
+
+[Home]https://github.com/adriancl1/Zork/wiki/Home
