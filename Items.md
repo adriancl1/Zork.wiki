@@ -25,3 +25,5 @@ the kitchen inside a drawer.
 
 * Aria’s diary: Explains the whole incident, you
 getting different endings as a reward.
+
+[Home](https://github.com/adriancl1/Zork/wiki/Home)
