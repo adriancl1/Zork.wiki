@@ -5,3 +5,5 @@ fact that using certain story related items changes the way the game develops an
 game ends. You’ll also need to play most of the endings to see the whole picture, adding 
 replay value to the game. Also, there’s a way to “win” and to “lose”, but there are different 
 endings in between.
+
+[Home](https://github.com/adriancl1/Zork/wiki/Home)
