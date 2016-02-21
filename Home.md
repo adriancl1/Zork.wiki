@@ -6,8 +6,8 @@ Please click any of the links to go to the desired section:
 
 [NPCs](https://github.com/adriancl1/Zork/wiki/NPCs)
 
-[Items]
+[Items](https://github.com/adriancl1/Zork/wiki/Items)
 
-[Game's special feature]
+[Game's special feature](https://github.com/adriancl1/Zork/wiki/Game's-special-feature)
 
-[Map]
+[Map](https://github.com/adriancl1/Zork/wiki/Map)
