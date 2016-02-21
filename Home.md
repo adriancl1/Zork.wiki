@@ -2,7 +2,7 @@
 
 Please click any of the links to go to the desired section:
 
-[Setting]
+[Setting](https://github.com/adriancl1/Zork/wiki/Setting)
 
 [NPCs]
 
